@@ -76,7 +76,7 @@
 
 | 📦 Repos | ⭐ Estrellas | 🍴 Forks | 👥 Seguidores | 🔥 Contrib. (año) | 🔥 Racha | 🏆 Máx |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| 69 | 9 | 7 | 6 | 900 | 2 d | 8 d |
+| 69 | 9 | 7 | 6 | 898 | 0 d | 8 d |
 
 **Lenguajes más usados**
 
