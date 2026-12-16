@@ -76,12 +76,12 @@
 
 | 📦 Repos | ⭐ Estrellas | 🍴 Forks | 👥 Seguidores | 🔥 Contrib. (año) | 🔥 Racha | 🏆 Máx |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| 69 | 9 | 7 | 6 | 914 | 2 d | 8 d |
+| 69 | 9 | 7 | 6 | 919 | 2 d | 8 d |
 
 **Lenguajes más usados**
 
 ```text
-TypeScript        ████████░░░░░░░░░░░░   40.9%
+TypeScript        ████████░░░░░░░░░░░░   40.8%
 Java              █████░░░░░░░░░░░░░░░   22.9%
 Jupyter Notebook  ███░░░░░░░░░░░░░░░░░   15.5%
 C++               █░░░░░░░░░░░░░░░░░░░    5.7%
